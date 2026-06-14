@@ -1,0 +1,60 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 3
+  tags: []
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - side tiles
+  - Water
+  - UI
+  - tiles
+  - triggers
+  - Player
+  - Background
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Background
+    uniqueID: 2801048857
+    locked: 0
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: side tiles
+    uniqueID: 3052215191
+    locked: 0
+  - name: tiles
+    uniqueID: 1381491733
+    locked: 0
+  - name: triggers
+    uniqueID: 1229949007
+    locked: 0
+  - name: Player
+    uniqueID: 2162834249
+    locked: 0
+  m_RenderingLayers:
+  - Default
